@@ -23,7 +23,7 @@ A simple Palindrome Checker built using HTML, CSS, and JavaScript as part of the
 
 ### 🚀 Live Demo
 
-"View Project" (YOUR_LIVE_DEMO_LINK)
+[View Project](https://shaiksajida124.github.io/Palindrome_Checker/)
 
 ### 📌 Project Status
 
